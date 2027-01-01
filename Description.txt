@@ -1,0 +1,1 @@
+Install vodka-legacy - Vodka Legacy — independent legacy-GPU compatibility fork of Vodka/LARP. Compute-based Mesh Shader emulation, no-barycentrics and non-RT support for Volta, Pascal, RDNA 1 and older GPUs. Independent release numbering.
